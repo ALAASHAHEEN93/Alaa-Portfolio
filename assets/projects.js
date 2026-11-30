@@ -197,7 +197,7 @@ window.PROJECTS = (function () {
       }
     },
     {
-      slug: "mivora", behance: null, repo: "https://github.com/ALAASHAHEEN93/Mivora-App",
+      slug: "mivora", behance: null, repo: "https://github.com/ALAASHAHEEN93/Mivora-App", live: "https://alaashaheen93.github.io/Mivora-App/#demos",
       tldr: { problem: "Families in Köln find children’s activities scattered across many sites, and mostly only in German.", role: "Concept, UX/UI design and full-stack development, with AI pair programming.", result: "A working, tested app prototype in 9 languages: discover, plan per child, save, share, and an admin dashboard." },
       title: "Mivora", tagline: "Family activity app for Köln", kind: "app", kindLabel: "Mobile app · Design & full-stack", year: "2026",
       role: "Concept, UX/UI design & full-stack development", platform: "Mobile-first web app · 9 languages", tools: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "next-intl", "Playwright"],
@@ -233,7 +233,7 @@ window.PROJECTS = (function () {
           type: [["Fredoka", "Logo and headings"], ["Nunito", "Body text and UI"], ["Noto Sans Arabic", "Arabic text"]] },
         decisionsTitle: ["Key decisions", "Safe for", "families"],
         decisions: [["Privacy by design", "Sign-in with a one-time email code, no passwords, no advertising or tracking; a child profile is only a nickname, birth year and interests."], ["Listings only with permission", "Activities are added by an admin or by providers, never copied from other sites."], ["Open weather data", "Rain tips use German Weather Service open data; only Köln’s coordinates are sent, never anything about the visitor."], ["Accessible and tested", "Automated accessibility checks on every main screen, all motion paused for reduced motion, and tests for sign-in, permissions and planning."]],
-        outcome: { title: ["Designed", "and built"], points: ["A working app prototype with accounts, calendar and admin dashboard", "9 languages, including Arabic right to left", "Light and dark mode with a custom illustrated brand", "Unit, end-to-end and accessibility tests"], ongoing: "Mivora is in its test phase: all listings are demo content, and it is not affiliated with the City of Köln. Next steps are a private test version online, legal review of the privacy texts, and the first real activities from providers who agree. The code is on GitHub." }
+        outcome: { title: ["Designed", "and built"], points: ["A working app prototype with accounts, calendar and admin dashboard", "9 languages, including Arabic right to left", "Light and dark mode with a custom illustrated brand", "Unit, end-to-end and accessibility tests"], cta: "Try the live demo", ongoing: "Mivora is in its test phase: all listings are demo content, and it is not affiliated with the City of Köln. A demo is online to try. Next steps are legal review of the privacy texts, and the first real activities from providers who agree. The code is on GitHub." }
       }
     },
     {
@@ -488,7 +488,7 @@ window.PROJECTS = (function () {
           type: [["Fredoka", "Logo und Überschriften"], ["Nunito", "Fließtext und UI"], ["Noto Sans Arabic", "Arabischer Text"]] },
         decisionsTitle: ["Wichtige Entscheidungen", "Sicher für", "Familien"],
         decisions: [["Datenschutz von Anfang an", "Anmeldung mit einmaligem E-Mail-Code, keine Passwörter, keine Werbung, kein Tracking; ein Kinderprofil ist nur Spitzname, Geburtsjahr und Interessen."], ["Angebote nur mit Erlaubnis", "Aktivitäten trägt ein Admin oder der Anbieter ein, sie werden nie von anderen Seiten kopiert."], ["Offene Wetterdaten", "Regentipps nutzen offene Daten des Deutschen Wetterdienstes; gesendet werden nur Kölns Koordinaten, nie etwas über Besucher:innen."], ["Barrierearm und getestet", "Automatische Barrierefreiheitstests auf allen Hauptscreens, Animationen pausieren bei reduzierter Bewegung, und Tests für Anmeldung, Rechte und Planung."]],
-        outcome: { title: ["Gestaltet", "und gebaut"], points: ["Ein funktionierender App-Prototyp mit Konten, Kalender und Admin-Dashboard", "9 Sprachen, auch Arabisch von rechts nach links", "Hell- und Dunkelmodus mit eigener illustrierter Marke", "Unit-, End-to-End- und Barrierefreiheitstests"], ongoing: "Mivora ist in der Testphase: Alle Angebote sind Beispielinhalte, und es besteht keine Verbindung zur Stadt Köln. Nächste Schritte sind eine private Testversion online, eine rechtliche Prüfung der Datenschutztexte und die ersten echten Angebote von Anbietern, die zustimmen. Der Code ist auf GitHub." }
+        outcome: { title: ["Gestaltet", "und gebaut"], points: ["Ein funktionierender App-Prototyp mit Konten, Kalender und Admin-Dashboard", "9 Sprachen, auch Arabisch von rechts nach links", "Hell- und Dunkelmodus mit eigener illustrierter Marke", "Unit-, End-to-End- und Barrierefreiheitstests"], cta: "Live-Demo ausprobieren", ongoing: "Mivora ist in der Testphase: Alle Angebote sind Beispielinhalte, und es besteht keine Verbindung zur Stadt Köln. Eine Demo ist online zum Ausprobieren. Nächste Schritte sind eine rechtliche Prüfung der Datenschutztexte und die ersten echten Angebote von Anbietern, die zustimmen. Der Code ist auf GitHub." }
       }
     },
     "coffee-lab": {
