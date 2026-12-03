@@ -237,6 +237,46 @@ window.PROJECTS = (function () {
       }
     },
     {
+      slug: "forno-nero", behance: null, repo: "https://github.com/ALAASHAHEEN93/Pizza-Website", live: "https://alaashaheen93.github.io/Pizza-Website/",
+      tldr: { problem: "Most pizzeria websites are a PDF menu and a phone number: you can’t see or shape the pizza you’re ordering.", role: "Concept, UI design and front-end development, with AI pair programming.", result: "A complete, installable ordering site: build a pizza topping by topping, check out, and follow the order live." },
+      title: "Forno Nero", tagline: "Wood-fired pizza ordering website", kind: "web", kindLabel: "Restaurant website · Design & front-end", year: "2026",
+      role: "Concept, UI design & front-end development", platform: "Responsive web · installable app", tools: ["HTML", "CSS", "JavaScript", "Leaflet", "OpenStreetMap"],
+      cover: "assets/work/forno-nero/cover.webp",
+      overview: [
+        "Forno Nero is a website for a wood-fired pizzeria where ordering feels like standing at the counter: pick a signature pie, or build your own on a prep table, topping by topping, and watch it come together in the box.",
+        "I designed and built it end to end in plain HTML, CSS and JavaScript, with no framework and no build step: menu, pizza builder, sides, deals, a stamp card, gift cards, checkout, live order tracking and an installable app."
+      ],
+      highlights: ["A pizza builder: tap a portion or drag single pieces onto the pie", "A rotating hero board with the five signature pizzas", "Pickup, dine-in or delivery, with a delivery-area check on a map", "Live order tracking, from the dough to the counter", "Stamp card, favourites, gift cards and one-tap reorder", "Installable as an app, and keeps working offline"],
+      tags: ["Restaurant", "Ordering", "UI design", "Front-end", "Interaction design", "PWA"],
+      images: ["assets/work/forno-nero/00-hero.webp", "assets/work/forno-nero/01-menu.webp", "assets/work/forno-nero/02-builder.webp", "assets/work/forno-nero/03-deals.webp", "assets/work/forno-nero/04-sides.webp", "assets/work/forno-nero/05-your-forno.webp", "assets/work/forno-nero/06-checkout.webp", "assets/work/forno-nero/07-order-tracking.webp", "assets/work/forno-nero/08-delivery-map.webp", "assets/work/forno-nero/09-mobile.webp", "assets/work/forno-nero/10-gallery.webp", "assets/work/forno-nero/11-footer.webp"],
+      facts: [["Role", "UI design & front-end"], ["Platform", "Responsive web · installable"], ["Built with", "HTML · CSS · JavaScript"], ["Year", "2026"]],
+      story: {
+        challenge: {
+          statement: "Ordering pizza online usually means scrolling a long list and hoping. Forno Nero lets you see the pizza you’re building, from the first topping to the moment it leaves the oven.", em: "see the pizza",
+          points: [["Show, don’t list", "Guests should see their pizza change as they add toppings, not read a list of extras."], ["One flow, three ways", "Pickup, dine-in at a table and delivery all go through the same simple checkout."], ["After the order", "Guests want to know when the pizza is ready, without calling the restaurant."], ["Reasons to come back", "A stamp card, saved favourites, gift cards and one-tap reorder."]]
+        },
+        rolesTitle: ["From concept", "to code"], rolesText: "I designed and built Forno Nero on my own, working with an AI coding assistant for the implementation.",
+        roles: [["Concept & UX", "The ordering flow from menu to tracking, and the idea of a prep table you build on, like a real pizza counter."], ["UI & brand", "The wood-fired red and charcoal palette, a condensed display type, real food photography and the oven-glow details."], ["Interaction design", "The rotating hero board, tap or drag toppings, the box that closes when you bake, and the order tracker."], ["Front-end", "Plain HTML, CSS and JavaScript, responsive from phone to desktop, with a Leaflet map and a service worker for the installable app."]],
+        featuresTitle: ["Walk", "through the order"], featuresText: "Eight moments, from the first pizza to the one on its way.",
+        features: [
+          { title: "Pizzas on the board", board: 0, text: "The hero is a wooden board that turns to the next signature pizza. Add it straight to the order, or send it to the prep table to change it." },
+          { title: "The signatures", board: 1, text: "Five pizzas with filters for vegetarian, spicy and with meat. Each card has Add to order and Customize side by side." },
+          { title: "Build it on the prep table", board: 2, text: "Pick a size and a sauce, then tap a topping to add a portion or drag single pieces onto the pie. The price and the summary update with every piece." },
+          { title: "Deals and sides", board: 3, text: "Ready-made bundles for lunch, two people and Friday nights, plus starters, desserts and drinks that go straight into the same order." },
+          { title: "Your Forno", board: 5, text: "A stamp card where the 10th pizza is free, your last order to repeat in one tap, pizzas you saved as favourites, and gift cards." },
+          { title: "A calm checkout", board: 6, text: "Pickup, dine-in or delivery, as soon as possible or a time slot, and only the details that order needs. Errors are explained in plain words." },
+          { title: "Follow your pizza", board: 7, text: "After ordering, a tracker shows each step from stretching the dough to ready at the counter, with the time it will be ready." },
+          { title: "Same oven, pocket size", board: 9, text: "On phones a short splash fires up the oven, the builder sits on top with the price always in reach, and the site installs like an app." }
+        ],
+        brand: { title: ["Wood fire,", "charcoal night"], text: "Charcoal and warm brown like the inside of an oven, with a tomato red kept for actions and prices and a crust orange for warm highlights. A tall condensed display type for headlines and a mono for prices and times, like a printed bill.",
+          palette: [["Charcoal", "#1A1412"], ["Oven brown", "#241C18"], ["Tomato", "#D93A22"], ["Crust", "#F29A3B"], ["Basil", "#5B8C3A"], ["Flour", "#F6EDE1"]],
+          type: [["Anton", "Headlines and the wordmark"], ["DM Sans", "Body text and UI"], ["DM Mono", "Prices, times and labels"]] },
+        decisionsTitle: ["Key decisions", "Simple to", "run"],
+        decisions: [["No framework, no build step", "Plain HTML, CSS and JavaScript, so the site is fast, easy to host anywhere and easy to change."], ["Restaurant details in one file", "Address, phone, opening hours and the delivery area live in one place; the open/closed badge, footer and checkout all read from it."], ["Honest about delivery", "The map shows the delivery circle, and checkout checks the address against it before an order is placed."], ["Works on a weak connection", "A service worker makes the site installable and keeps the saved copy working when the network drops."]],
+        outcome: { title: ["Designed,", "built and live"], points: ["A complete ordering flow, from menu to live tracking", "A pizza builder you can tap or drag", "Responsive and installable as an app", "Loyalty features: stamp card, favourites, gift cards"], cta: "Try the live demo", ongoing: "Forno Nero is a portfolio project: the restaurant, address, prices and reviews are sample content, and orders are only saved in your browser, so nothing is cooked or charged. Photos are from Unsplash. The code is on GitHub." }
+      }
+    },
+    {
       slug: "coffee-lab", demoVideo: "assets/work/coffee-lab/demo.mp4", demoPoster: "assets/work/coffee-lab/demo-poster.webp", behance: null, repo: "https://github.com/ALAASHAHEEN93/Coffee-Lab", live: "https://alaashaheen93.github.io/Coffee-Lab/",
       tldr: { problem: "Most coffee shops online look the same and don’t help you understand how a coffee will taste.", role: "Concept, UI design and full-stack development, on my own.", result: "A bilingual shop in Next.js and Payload CMS with interactive flavour tools, a cart and user accounts." },
       title: "CoffeeLab", tagline: "A molecular roastery online shop", kind: "web", kindLabel: "E-commerce · Design & full-stack", year: "2026",
@@ -489,6 +529,39 @@ window.PROJECTS = (function () {
         decisionsTitle: ["Wichtige Entscheidungen", "Sicher für", "Familien"],
         decisions: [["Datenschutz von Anfang an", "Anmeldung mit einmaligem E-Mail-Code, keine Passwörter, keine Werbung, kein Tracking; ein Kinderprofil ist nur Spitzname, Geburtsjahr und Interessen."], ["Angebote nur mit Erlaubnis", "Aktivitäten trägt ein Admin oder der Anbieter ein, sie werden nie von anderen Seiten kopiert."], ["Offene Wetterdaten", "Regentipps nutzen offene Daten des Deutschen Wetterdienstes; gesendet werden nur Kölns Koordinaten, nie etwas über Besucher:innen."], ["Barrierearm und getestet", "Automatische Barrierefreiheitstests auf allen Hauptscreens, Animationen pausieren bei reduzierter Bewegung, und Tests für Anmeldung, Rechte und Planung."]],
         outcome: { title: ["Gestaltet", "und gebaut"], points: ["Ein funktionierender App-Prototyp mit Konten, Kalender und Admin-Dashboard", "9 Sprachen, auch Arabisch von rechts nach links", "Hell- und Dunkelmodus mit eigener illustrierter Marke", "Unit-, End-to-End- und Barrierefreiheitstests"], cta: "Live-Demo ausprobieren", ongoing: "Mivora ist in der Testphase: Alle Angebote sind Beispielinhalte, und es besteht keine Verbindung zur Stadt Köln. Eine Demo ist online zum Ausprobieren. Nächste Schritte sind eine rechtliche Prüfung der Datenschutztexte und die ersten echten Angebote von Anbietern, die zustimmen. Der Code ist auf GitHub." }
+      }
+    },
+    "forno-nero": {
+      tagline: "Website für Holzofen-Pizza mit Bestellung", kindLabel: "Restaurant-Website · Design & Front-End", role: "Konzept, UI Design & Front-End-Entwicklung", platform: "Responsive Web · als App installierbar",
+      tldr: { problem: "Die meisten Pizzeria-Websites sind eine PDF-Speisekarte und eine Telefonnummer: Die Pizza, die man bestellt, sieht und gestaltet man nicht.", role: "Konzept, UI Design und Front-End-Entwicklung, mit KI-Unterstützung beim Programmieren.", result: "Eine komplette, installierbare Bestellseite: Pizza Belag für Belag bauen, bestellen und die Bestellung live verfolgen." },
+      overview: ["Forno Nero ist die Website einer Holzofen-Pizzeria, auf der sich Bestellen anfühlt wie an der Theke: eine Signature-Pizza wählen oder die eigene auf einem Arbeitstisch bauen, Belag für Belag, und zusehen, wie sie im Karton entsteht.", "Ich habe sie komplett gestaltet und gebaut, mit purem HTML, CSS und JavaScript, ohne Framework und ohne Build-Schritt: Speisekarte, Pizza-Baukasten, Beilagen, Angebote, Stempelkarte, Gutscheine, Checkout, Live-Bestellstatus und eine installierbare App."],
+      highlights: ["Ein Pizza-Baukasten: eine Portion antippen oder einzelne Stücke auf die Pizza ziehen", "Ein drehendes Holzbrett mit den fünf Signature-Pizzen", "Abholen, vor Ort essen oder Lieferung, mit Prüfung des Liefergebiets auf einer Karte", "Live-Bestellstatus, vom Teig bis zur Theke", "Stempelkarte, Favoriten, Gutscheine und Nachbestellen mit einem Tipp", "Als App installierbar und offline nutzbar"],
+      tags: ["Restaurant", "Bestellung", "UI Design", "Front-End", "Interaction Design", "PWA"],
+      facts: [["Rolle", "UI Design & Front-End"], ["Plattform", "Responsive Web · installierbar"], ["Gebaut mit", "HTML · CSS · JavaScript"], ["Jahr", "2026"]],
+      story: {
+        challenge: {
+          statement: "Pizza online bestellen heißt meist: eine lange Liste durchscrollen und hoffen. Bei Forno Nero sieht man die Pizza, die man baut, vom ersten Belag bis sie den Ofen verlässt.", em: "sieht man die Pizza",
+          points: [["Zeigen statt auflisten", "Gäste sollen sehen, wie sich ihre Pizza mit jedem Belag verändert, statt eine Liste von Extras zu lesen."], ["Ein Ablauf, drei Wege", "Abholen, am Tisch essen und Lieferung laufen über denselben einfachen Checkout."], ["Nach der Bestellung", "Gäste wollen wissen, wann die Pizza fertig ist, ohne im Restaurant anzurufen."], ["Gründe wiederzukommen", "Eine Stempelkarte, gespeicherte Favoriten, Gutscheine und Nachbestellen mit einem Tipp."]]
+        },
+        rolesTitle: ["Vom Konzept", "zum Code"], rolesText: "Ich habe Forno Nero eigenständig gestaltet und gebaut und bei der Umsetzung mit einem KI-Coding-Assistenten gearbeitet.",
+        roles: [["Konzept & UX", "Der Bestellablauf von der Speisekarte bis zum Status und die Idee eines Arbeitstischs, auf dem man baut, wie an einer echten Pizzatheke."], ["UI & Marke", "Die Palette aus Holzofenrot und Kohle, eine schmale Display-Schrift, echte Food-Fotos und die Details im Ofenglühen."], ["Interaction Design", "Das drehende Brett im Hero, Beläge antippen oder ziehen, der Karton, der sich beim Backen schließt, und der Bestellstatus."], ["Front-End", "Pures HTML, CSS und JavaScript, responsive vom Smartphone bis zum Desktop, mit Leaflet-Karte und Service Worker für die installierbare App."]],
+        featuresTitle: ["Ein Rundgang", "durch die Bestellung"], featuresText: "Acht Momente, von der ersten Pizza bis zu der, die unterwegs ist.",
+        features: [
+          { title: "Pizzen auf dem Brett", board: 0, text: "Der Hero ist ein Holzbrett, das sich zur nächsten Signature-Pizza dreht. Direkt bestellen oder zum Arbeitstisch schicken, um sie zu ändern." },
+          { title: "Die Signatures", board: 1, text: "Fünf Pizzen mit Filtern für vegetarisch, scharf und mit Fleisch. Jede Karte hat „Bestellen“ und „Anpassen“ nebeneinander." },
+          { title: "Auf dem Arbeitstisch bauen", board: 2, text: "Größe und Soße wählen, dann einen Belag antippen für eine Portion oder einzelne Stücke auf die Pizza ziehen. Preis und Übersicht aktualisieren sich mit jedem Stück." },
+          { title: "Angebote und Beilagen", board: 3, text: "Fertige Bundles für mittags, zu zweit und Freitagabend, dazu Vorspeisen, Desserts und Getränke in derselben Bestellung." },
+          { title: "Dein Forno", board: 5, text: "Eine Stempelkarte, bei der die 10. Pizza gratis ist, die letzte Bestellung mit einem Tipp wiederholen, gespeicherte Lieblingspizzen und Gutscheine." },
+          { title: "Ein ruhiger Checkout", board: 6, text: "Abholen, vor Ort oder Lieferung, so schnell wie möglich oder zu einer Uhrzeit, und nur die Angaben, die diese Bestellung braucht. Fehler werden in einfachen Worten erklärt." },
+          { title: "Die Pizza verfolgen", board: 7, text: "Nach der Bestellung zeigt ein Status jeden Schritt, vom Teigziehen bis abholbereit an der Theke, mit der Uhrzeit, wann sie fertig ist." },
+          { title: "Derselbe Ofen im Taschenformat", board: 9, text: "Auf dem Smartphone heizt ein kurzer Splash den Ofen an, der Baukasten steht oben mit dem Preis immer in Reichweite, und die Seite lässt sich wie eine App installieren." }
+        ],
+        brand: { title: ["Holzfeuer,", "Kohlenacht"], text: "Kohle und warmes Braun wie das Innere eines Ofens, ein Tomatenrot nur für Aktionen und Preise und ein Krustenorange für warme Akzente. Eine hohe, schmale Display-Schrift für Headlines und eine Mono-Schrift für Preise und Zeiten, wie auf einem gedruckten Bon.",
+          palette: [["Kohle", "#1A1412"], ["Ofenbraun", "#241C18"], ["Tomate", "#D93A22"], ["Kruste", "#F29A3B"], ["Basilikum", "#5B8C3A"], ["Mehl", "#F6EDE1"]],
+          type: [["Anton", "Headlines und Wortmarke"], ["DM Sans", "Fließtext und UI"], ["DM Mono", "Preise, Zeiten und Labels"]] },
+        decisionsTitle: ["Wichtige Entscheidungen", "Einfach zu", "betreiben"],
+        decisions: [["Kein Framework, kein Build-Schritt", "Pures HTML, CSS und JavaScript: Die Seite ist schnell, lässt sich überall hosten und leicht ändern."], ["Restaurantdaten in einer Datei", "Adresse, Telefon, Öffnungszeiten und Liefergebiet stehen an einer Stelle; Geöffnet-Badge, Footer und Checkout lesen alle daraus."], ["Ehrlich beim Liefern", "Die Karte zeigt den Lieferkreis, und der Checkout prüft die Adresse, bevor eine Bestellung aufgegeben wird."], ["Auch bei schwachem Netz", "Ein Service Worker macht die Seite installierbar und hält die gespeicherte Version nutzbar, wenn das Netz ausfällt."]],
+        outcome: { title: ["Gestaltet,", "gebaut und live"], points: ["Ein kompletter Bestellablauf, von der Speisekarte bis zum Live-Status", "Ein Pizza-Baukasten zum Antippen oder Ziehen", "Responsive und als App installierbar", "Treue-Funktionen: Stempelkarte, Favoriten, Gutscheine"], cta: "Live-Demo ausprobieren", ongoing: "Forno Nero ist ein Portfolio-Projekt: Restaurant, Adresse, Preise und Bewertungen sind Beispielinhalte, und Bestellungen werden nur im eigenen Browser gespeichert, es wird also nichts gebacken oder berechnet. Die Fotos sind von Unsplash. Der Code liegt auf GitHub." }
       }
     },
     "coffee-lab": {
